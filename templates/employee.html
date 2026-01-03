@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Meter Update</title>
+</head>
+<body>
+    <h2>EB Meter Reading Update</h2>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+
+    <form method="POST">
+        EB Number:<br>
+        <input type="text" name="eb_number" required><br><br>
+
+        Current Reading:<br>
+        <input type="number" name="current" required><br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>

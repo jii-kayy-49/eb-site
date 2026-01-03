@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Shutdown Update</title>
+</head>
+<body>
+    <h2>Update Monthly Shutdown</h2>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <form method="POST">
+        Area:<br>
+        <input type="text" name="area" required><br><br>
+
+        Start Date (YYYY-MM-DD):<br>
+        <input type="date" name="start_date" required><br><br>
+
+        End Date (YYYY-MM-DD):<br>
+        <input type="date" name="end_date" required><br><br>
+
+        Description:<br>
+        <input type="text" name="description"><br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>

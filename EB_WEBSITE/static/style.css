@@ -1,0 +1,36 @@
+body {
+    font-family: Arial;
+    background: #f2f6ff;
+    padding: 30px;
+}
+
+h2 {
+    color: #003366;
+}
+
+form {
+    background: white;
+    padding: 20px;
+    width: 300px;
+    border-radius: 5px;
+}
+
+input, select, textarea, button {
+    width: 100%;
+    padding: 8px;
+    margin: 6px 0;
+}
+
+button {
+    background: #003366;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+a {
+    display: block;
+    margin: 10px 0;
+    color: #003366;
+    text-decoration: none;
+}

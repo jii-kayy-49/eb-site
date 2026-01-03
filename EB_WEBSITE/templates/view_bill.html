@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>View Bill</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h2>Electricity Bill</h2>
+
+{% if bill %}
+    <p><strong>EB Number:</strong> {{ bill.eb_number }}</p>
+    <p><strong>Amount:</strong> ₹{{ bill.amount }}</p>
+    <p><strong>Due Date:</strong> {{ bill.due_date }}</p>
+    <p><strong>Status:</strong> {{ bill.status }}</p>
+{% else %}
+    <p>No bill available</p>
+{% endif %}
+
+<a href="/pay">Pay Now</a>
+
+</body>
+</html>

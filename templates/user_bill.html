@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>View Your Bill</title>
+</head>
+<body>
+    <h2>Your EB Bill</h2>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <form method="POST">
+        Enter EB Number:<br>
+        <input type="text" name="eb_number" required>
+        <button type="submit">View Bill</button>
+    </form>
+
+    {% if bill %}
+        <h3>Bill Details:</h3>
+        <p>EB Number: {{ bill['eb_number'] }}</p>
+        <p>Previous Reading: {{ bill['previous'] }}</p>
+        <p>Current Reading: {{ bill['current'] }}</p>
+        <p>Units Consumed: {{ bill['units'] }}</p>
+        <p>Amount Due: ₹{{ bill['amount'] }}</p>
+        <p>Due Date: {{ bill['due_date'] }}</p>
+        <p>Status: {{ bill['status'] }}</p>
+
+        <a href="/pay/{{ bill['eb_number'] }}">Pay Now</a>
+    {% endif %}
+
+</body>
+</html>
